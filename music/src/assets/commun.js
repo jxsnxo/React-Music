@@ -1,0 +1,1 @@
+export const podcastsapiURL = "https://musicstoreapi.herokuapp.com";
